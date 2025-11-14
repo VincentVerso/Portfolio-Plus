@@ -1,0 +1,66 @@
+# ----------------------------------------------------------------
+# WordPress & Sensitive Files
+# ----------------------------------------------------------------
+
+# Ignore environment variables
+.env
+*.env
+.env.*
+
+# Ignore WordPress debug log
+debug.log
+
+# Ignore OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignore IDE/editor files
+.vscode/
+.idea/
+
+# ----------------------------------------------------------------
+# Node.js / Block Dependencies (Inside the 'portfolio-grid' folder)
+# ----------------------------------------------------------------
+
+# This is the most important one. It points to node_modules
+# inside your block's sub-directory.
+/portfolio-grid/node_modules/
+
+# Other Node.js logs and caches
+/portfolio-grid/logs/
+/portfolio-grid/*.log
+/portfolio-grid/npm-debug.log*
+/portfolio-grid/yarn-debug.log*
+/portfolio-grid/yarn-error.log*
+/portfolio-grid/.npm
+/portfolio-grid/.eslintcache
+
+# Compiled binary addons
+/portfolio-grid/build/Release
+
+# ----------------------------------------------------------------
+# Build Artifacts & Zips
+# ----------------------------------------------------------------
+
+# Output of `npm pack`
+*.tgz
+
+# Output of `wp-scripts plugin-zip`
+*.zip
+
+# Note on the 'build' folder:
+# The @wordpress/create-block tool usually does *not*
+# ignore the /build folder. This is so your plugin
+# can be installed directly from GitHub without needing
+# a build step.
+#
+# If you want to ignore it (for a developer-only repo),
+# add this line:
+#/portfolio-grid/build/
+# Ignore node_modules folders in any sub-directory
+**/node_modules
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
